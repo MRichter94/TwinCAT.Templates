@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "TwinCAT.Templates contributors",
+  "classifications": ["Library", "TwinCAT"],
+  "name": "TwinCAT Library Template",
+  "tags": {
+      "language": "ST",
+      "type": "solution"
+  },
+  "identity": "TwinCAT.Templates.Library",
+  "shortName": "twincatlibrary",
+  "sourceName": "Template",
+  "guids": [
+    "503f9abd-20c9-4fb7-8edb-5aad30cecfbf",
+    "f29b3aec-3e1c-4b59-ac72-556696b0d60d",
+    "b0971c90-0173-41bb-9d6c-ff0dd8d9a5f8",
+    "dd43db4b-da36-44c6-ab21-810bf654a03d",
+    "08370193-6ad0-4785-a6c7-6a82a1b52012",
+    "9c279234-c125-45bf-9451-01b9b0eee75c",
+    "9947d12d-0eea-4fbe-ba6a-554d606a6b11",
+    "b9a500f8-dae2-4111-8e62-63fa33af56ee",
+    "958d48a8-08cc-4905-8f5e-67353b9fe101",
+    "b52c92a4-db6d-47e8-9a19-00a058e07d37",
+    "50b6070e-c771-4951-bfcd-209fb65a489b",
+    "491899e4-eef0-4331-9e14-8b70bdf3bea4",
+    "0c0f290c-ad96-494a-8c7b-992059eeec7e",
+    "3140a83b-7a31-4b3f-869d-034a815d72c0",
+    "e280f389-e103-43d1-b198-b5fc453236bb"
+  ],
+  "sources": [
+    {
+      "exclude": [
+        ".template.config/**",
+        ".vs/**",
+        "**/.vs/**",
+        "**/.git/**",
+        "**/bin/**",
+        "**/obj/**",
+        "**/_Boot/**",
+        "**/_CompileInfo/**",
+        "**/*.tmc"
+      ]
+    }
+  ],
+  "symbols": {
+    "TsprojGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "TsprojGuid"
+    },
+    "PlcProjGuid": {
+        "type": "generated",
+        "generator": "guid",
+        "replaces": "PlcProjGuid"
+    },
+    "SlnGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "SlnGuid"
+    },
+    "ApplicationGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "ApplicationGuid"
+    },
+    "TypeSystemGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "TypeSystemGuid"
+    },
+    "TaskInfoGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "TaskInfoGuid"
+    },
+    "KindOfTaskGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "KindOfTaskGuid"
+    },
+    "JitterDistributionGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "JitterDistributionGuid"
+    },
+    "LibraryReferencesGuid": {
+      "type": "generated",
+      "generator": "guid",
+      "replaces": "LibraryReferencesGuid"
+    }
+  }
+}

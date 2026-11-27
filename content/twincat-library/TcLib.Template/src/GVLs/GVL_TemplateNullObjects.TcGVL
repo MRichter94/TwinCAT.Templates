@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL_TemplateNullObjects" Id="{9947d12d-0eea-4fbe-ba6a-554d606a6b11}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'global_init_slot' := '49975'} // init before constants
+VAR_GLOBAL
+  ;
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

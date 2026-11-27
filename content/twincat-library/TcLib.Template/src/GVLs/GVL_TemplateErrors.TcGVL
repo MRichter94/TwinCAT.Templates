@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL_TemplateErrors" Id="{e280f389-e103-43d1-b198-b5fc453236bb}">
+	<Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'analysis' := '-33'}
+VAR_GLOBAL CONSTANT
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="F_ConfigureTemplateLibrary" Id="{50b6070e-c771-4951-bfcd-209fb65a489b}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION F_ConfigureTemplateLibrary : BOOL
+VAR_INPUT
+END_VAR]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

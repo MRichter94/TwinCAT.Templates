@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL_TemplateLibInternal" Id="{958d48a8-08cc-4905-8f5e-67353b9fe101}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL INTERNAL
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

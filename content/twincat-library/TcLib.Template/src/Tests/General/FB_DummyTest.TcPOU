@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="FB_DummyTest" Id="{0c0f290c-ad96-494a-8c7b-992059eeec7e}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK INTERNAL FB_DummyTest EXTENDS TcUnit.FB_TestSuite
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[DummyTest();]]></ST>
+    </Implementation>
+    <Method Name="DummyTest" Id="{3140a83b-7a31-4b3f-869d-034a815d72c0}">
+      <Declaration><![CDATA[METHOD PRIVATE DummyTest
+VAR
+  bResult : BOOL := TRUE;
+END_VAR]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[TEST('DummyTest');
+
+AssertTrue(Condition := bResult, Message := 'Should never fail');
+
+TEST_FINISHED();]]></ST>
+      </Implementation>
+    </Method>
+  </POU>
+</TcPlcObject>
