@@ -56,10 +56,11 @@ parent directory to `-o`, not the `TcLib.Motion` folder itself. Set the company
 and author in the generated PLC project properties before releasing the library.
 
 The starter contains standard GVLs, an empty configuration function and a TcUnit
-dummy test. Its generated README describes the layout and testing setup. The
-starter test program does not yet invoke the TcUnit scheduler; configure and
-validate it before running tests. Generation does not build the project, install
-PLC libraries, initialize Git or deploy to a target.
+dummy test. The generated README describes the workflow; its
+[architecture documentation](content/twincat-library/TcLib.Template/docs/README.md)
+explains the GVLs and configuration. The starter test program does not yet invoke
+the TcUnit scheduler; configure and validate it before running tests. Generation
+does not build the project, install PLC libraries, initialize Git or deploy to a target.
 
 ## Validate the template
 

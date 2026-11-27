@@ -9,6 +9,7 @@ title/placeholder is `TcLib.Template`. Set the company and author in the PLC
 project properties before releasing the library.
 
 - [Prerequisites](#prerequisites)
+- [Workflow](#workflow)
 - [Releases](#releases)
 - [Documentation](#documentation)
 - [Testing](#testing)
@@ -38,6 +39,17 @@ The reference is already present; generating this project does not install
 TcUnit. Use the same approved version on developer machines and build agents.
 An unresolved reference can cause `TcUnit.FB_TestSuite`, `AssertTrue` and
 `TEST_FINISHED` compilation errors.
+
+## Workflow
+
+1. Add library objects and document the public API. Set the company and author.
+2. Add shared settings only when needed. Implement and call the configurator
+   during application initialization; check its result before using the library.
+   See [architecture and configuration](docs/README.md).
+3. Add tests, connect the TcUnit scheduler and run the tests on an approved target.
+4. Use a project reference or install the library locally. Check references,
+   versions and the consuming project's build.
+5. Build and validate the library and a consumer before releasing a version.
 
 ## Releases
 
